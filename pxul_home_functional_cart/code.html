@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="es" style=""><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>PXUL - Premium Vaping Experience</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&amp;family=Inter:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "secondary-container": "#484949",
+                        "on-secondary": "#2f3131",
+                        "primary-fixed-dim": "#c6c6c6",
+                        "primary-fixed": "#e2e2e2",
+                        "on-tertiary-container": "#747576",
+                        "background": "#000000",
+                        "tertiary": "#c6c6c7",
+                        "inverse-on-surface": "#313030",
+                        "primary": "#ffffff",
+                        "surface-container": "#0a0a0a",
+                        "on-primary-container": "#757575",
+                        "tertiary-container": "#000000",
+                        "surface-container-high": "#111111",
+                        "surface-tint": "#c6c6c6",
+                        "error-container": "#93000a",
+                        "on-error": "#690005",
+                        "inverse-surface": "#e5e2e1",
+                        "tertiary-fixed": "#e2e2e2",
+                        "secondary-fixed-dim": "#c6c6c6",
+                        "surface-container-lowest": "#000000",
+                        "surface": "#000000",
+                        "on-tertiary-fixed-variant": "#454747",
+                        "inverse-primary": "#5e5e5e",
+                        "surface-container-low": "#050505",
+                        "on-surface": "#ffffff",
+                        "primary-container": "#000000",
+                        "outline": "#988e90",
+                        "on-error-container": "#ffdad6",
+                        "error": "#ffb4ab",
+                        "surface-bright": "#1a1a1a",
+                        "on-primary-fixed-variant": "#474747",
+                        "outline-variant": "#4c4546",
+                        "on-tertiary": "#2f3131",
+                        "on-primary-fixed": "#1b1b1b",
+                        "on-secondary-fixed": "#1a1c1c",
+                        "on-background": "#ffffff",
+                        "secondary": "#c6c6c6",
+                        "on-primary": "#000000",
+                        "secondary-fixed": "#e3e2e2",
+                        "surface-variant": "#1a1a1a",
+                        "surface-dim": "#000000",
+                        "on-secondary-container": "#b8b8b8",
+                        "on-secondary-fixed-variant": "#464747",
+                        "on-tertiary-fixed": "#1a1c1c",
+                        "surface-container-highest": "#1a1a1a",
+                        "on-surface-variant": "#cccccc",
+                        "tertiary-fixed-dim": "#c6c6c7"
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    spacing: {
+                        "margin-desktop": "80px",
+                        "gutter": "24px",
+                        "margin-mobile": "20px",
+                        "unit": "8px",
+                        "container-max": "1440px"
+                    },
+                    fontFamily: {
+                        "display-lg": ["Montserrat"],
+                        "display-lg-mobile": ["Montserrat"],
+                        "headline-lg": ["Montserrat"],
+                        "headline-xl": ["Montserrat"],
+                        "body-md": ["Inter"],
+                        "label-sm": ["Inter"],
+                        "body-lg": ["Inter"]
+                    },
+                    fontSize: {
+                        "display-lg": ["80px", { "lineHeight": "90px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "display-lg-mobile": ["48px", { "lineHeight": "52px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "fontWeight": "600" }],
+                        "headline-xl": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "label-sm": ["12px", { "lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }]
+                    },
+                    animation: {
+                        'spin-slow': 'spin 20s linear infinite',
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body {
+            background-color: #000000;
+            color: #ffffff;
+        }
+        .chrome-text {
+            background: linear-gradient(180deg, #ffffff 0%, #a0a0a0 50%, #ffffff 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .glass-panel {
+            background: rgba(15, 15, 15, 0.6);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+        .chrome-btn {
+            background: linear-gradient(180deg, #ffffff 0%, #c6c6c6 50%, #e2e2e2 100%);
+            color: #000000;
+            box-shadow: 0px 4px 20px rgba(255, 255, 255, 0.15);
+        }
+        .chrome-btn:hover {
+            background: linear-gradient(180deg, #ffffff 0%, #e2e2e2 50%, #ffffff 100%);
+            box-shadow: 0px 8px 30px rgba(255, 255, 255, 0.25);
+        }
+        .ghost-btn {
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            background: transparent;
+            color: #ffffff;
+        }
+        .ghost-btn:hover {
+            background: rgba(255, 255, 255, 0.1);
+        }
+        .product-card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0px 10px 40px rgba(0, 0, 0, 0.5);
+            border-color: rgba(255, 255, 255, 0.2);
+        }
+    </style>
+</head>
+<body class="antialiased min-h-screen flex flex-col relative overflow-x-hidden">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-black/50 backdrop-blur-xl border-b border-white/5">
+<div class="flex justify-between items-center h-20 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg font-bold tracking-tighter text-on-surface">PXUL</div>
+<div class="hidden md:flex gap-8 items-center">
+<a class="text-primary font-bold border-b-2 border-primary pb-1 font-label-sm text-label-sm uppercase" href="#">Inicio</a>
+<a class="text-on-surface-variant hover:text-on-surface transition-colors duration-300 font-label-sm text-label-sm uppercase" href="#productos">Productos</a>
+<a class="text-on-surface-variant hover:text-on-surface transition-colors duration-300 font-label-sm text-label-sm uppercase" href="#nosotros">Nosotros</a>
+<a class="text-on-surface-variant hover:text-on-surface transition-colors duration-300 font-label-sm text-label-sm uppercase" href="#contacto">Contacto</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="text-primary hover:bg-white/10 transition-all duration-300 p-2 rounded-full relative" id="cart-toggle">
+<span class="material-symbols-outlined" style='font-variation-settings: "FILL" 0;'>shopping_cart</span>
+<span class="absolute -top-1 -right-1 bg-error text-white text-[10px] font-bold w-5 h-5 rounded-full flex items-center justify-center hidden" id="cart-counter">0</span>
+</button>
+</div>
+</div>
+</nav>
+<!-- SideNavBar (Cart) -->
+<div class="fixed right-0 top-0 h-full w-full md:w-[400px] z-[60] bg-surface-container-highest/95 backdrop-blur-2xl border-l border-white/5 shadow-2xl shadow-black/50 transform translate-x-full transition-transform duration-500 ease-in-out flex flex-col p-8" id="cart-sidebar">
+<div class="flex justify-between items-center mb-8">
+<div>
+<h2 class="font-headline-xl text-headline-xl text-primary">Tu Carrito</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">Exclusividad en cada calada</p>
+</div>
+<button class="text-on-surface-variant hover:text-on-surface" id="cart-close">
+<span class="material-symbols-outlined">close</span>
+</button>
+</div>
+<div class="flex-grow flex flex-col gap-4 overflow-y-auto" id="cart-items-container">
+<div class="mt-auto text-center py-8 text-on-surface-variant font-body-md text-body-md">
+                Tu carrito está vacío.
+            </div>
+</div>
+<div class="mt-auto pt-8 border-t border-white/5">
+<div class="flex justify-between items-center mb-6">
+<span class="text-on-surface-variant font-bold uppercase tracking-wider text-sm">Total</span>
+<span class="text-primary font-headline-lg text-headline-lg font-bold" id="cart-total">$0.00 MXN</span>
+</div>
+<button class="w-full chrome-btn font-label-sm text-label-sm uppercase py-4 rounded-lg font-bold tracking-widest transition-all" id="checkout-btn">
+                Finalizar Compra
+            </button>
+</div>
+</div>
+<!-- Overlay for Sidebar -->
+<div class="fixed inset-0 bg-black/80 backdrop-blur-sm z-[55] hidden transition-opacity duration-300 opacity-0" id="cart-overlay"></div>
+<!-- Main Content -->
+<main class="flex-grow pt-20">
+<!-- Hero Section -->
+<section class="relative min-h-[921px] flex flex-col items-center justify-center px-margin-mobile md:px-margin-desktop overflow-hidden">
+<!-- Background Elements -->
+<div class="absolute inset-0 z-0 bg-black"></div>
+<div class="relative z-10 flex flex-col items-center max-w-container-max mx-auto text-center">
+<!-- Rotating Logo -->
+<div class="w-64 h-64 md:w-96 md:h-96 mb-12 flex items-center justify-center">
+<img alt="PXUL Logo" class="w-full h-full object-contain animate-spin-slow drop-shadow-[0_0_30px_rgba(255,255,255,0.2)]" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCbFeJCg4JHI3XvvXft7iYv2KmOuwSyF6kEoDcrsvac66RLeVyJRoarkA1SEe8iRkEs4vT0iMbqKLIOeNK9gg1skk_WurFWN82sdz90aciRO6YPXu6HZHkQp4mUPz9flAAVu-1sUZm1vlAsaioU3948yJeBLm2Suq5g01BiplGqJxCr-NI0lsA9tS9IP8HZENqzMLfw5EJ377UTrlF1lsrK4t1UKPgqn6JclCEb0szvssvVMHmbeLhbo2EOnioMCQQKUO-AhiC3tEhL"/>
+</div>
+<h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-on-surface mb-6 max-w-4xl mx-auto leading-tight">
+<span class="chrome-text">Los mejores sabores</span><br/>y calidad premium
+                </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-12 max-w-2xl mx-auto">
+                    Entregas personales en Celaya, Gto y por Uber. Experimenta la precisión en cada detalle.
+                </p>
+<div class="flex flex-col sm:flex-row gap-6 w-full sm:w-auto justify-center">
+<button class="chrome-btn font-headline-lg-mobile text-headline-lg-mobile px-12 py-4 rounded-lg font-bold transition-all">
+                        Comprar Ahora
+                    </button>
+<a class="ghost-btn font-headline-lg-mobile text-headline-lg-mobile px-12 py-4 rounded-lg font-bold transition-all flex items-center justify-center" href="#productos">
+                        Ver Colección
+                    </a>
+</div>
+</div>
+</section>
+<!-- Products Section -->
+<section class="py-24 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto relative bg-black" id="productos">
+<div class="mb-16 md:mb-24 flex flex-col md:flex-row justify-between items-end gap-8">
+<div>
+<h2 class="font-headline-xl text-headline-xl text-on-surface mb-4">Vapes</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">Dispositivos diseñados para el rendimiento absoluto.</p>
+</div>
+<div class="hidden md:flex gap-2">
+<button class="w-12 h-12 rounded-full glass-panel flex items-center justify-center hover:bg-white/10 transition-colors">
+<span class="material-symbols-outlined text-on-surface">arrow_back</span>
+</button>
+<button class="w-12 h-12 rounded-full glass-panel flex items-center justify-center hover:bg-white/10 transition-colors">
+<span class="material-symbols-outlined text-on-surface">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Bento Grid Layout -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter auto-rows-[400px]">
+<!-- Product 1: FASTA -->
+<div class="glass-panel rounded-xl overflow-hidden md:col-span-8 relative group product-card-hover transition-all duration-500 product-card" data-id="fasta" data-image="https://lh3.googleusercontent.com/aida/AP1WRLsWXIbWSY65g-C_JCNSmf2qii3tuek3OoDqiAibupvsUoVvdqfXUtId2jYNIxROm_5n8D3D8FR221soewyf7k3NA_2bztCaEc4dOhvau2qPJQ5JNARg7amHRGxOxrWbIMVhIxU2WAiVWdXaEFcxan6Y9LomMOIPbEmIKmgpa3xKcXm2vBtBYW7KCzDy0iaClnhNC8gsq3uzWUGg7VmwhB6lJqnZXm827uTQLq1oLcxRsI3rEjkgQluNMcvD" data-name="FASTA" data-price="250">
+<a href="/pxul_fasta_functional_cart/code.html" class="absolute inset-0 z-10"></a>
+<div class="absolute inset-0 flex items-center justify-center p-12">
+<img alt="FASTA Device" class="h-full object-contain filter drop-shadow-2xl transition-transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA_wacBWrVV6rGjLKvukUS8Ya2Nv-UaSSGXryIhxz0PUxyPWFHhUuN5XMr2pUuouIYq2IZooz_Y3KWGzNFlPElPF2J6lsUgMzHj2yuB5gfI7NahvB1YF9KYZOomObPj0J0WH9NdvHjdA-rmnHlAhcqGb4mLfcHOOYDaEkRN7Kl13eFeKgPj1ZpxldM2_VtVbFN_fFxj7Qf7qu-7YTysvnR0dOhORdv7nf0rKdww3-xXk1Xm97ShSBcuGUVmZ3NkQBpbcTs2tt2GAk1ZhRs"/>
+</div>
+<div class="absolute bottom-0 left-0 w-full p-8 bg-gradient-to-t from-black/90 to-transparent">
+<div class="flex justify-between items-end">
+<div>
+<span class="inline-block px-3 py-1 rounded-full border border-primary/50 text-primary font-label-sm text-label-sm uppercase mb-4 backdrop-blur-md">Premium</span>
+<h3 class="font-headline-lg text-headline-lg text-on-surface">FASTA</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2">$250 MXN</p>
+</div>
+<button class="w-12 h-12 rounded-full bg-white text-black flex items-center justify-center hover:scale-110 transition-transform add-to-cart-btn relative z-20">
+<span class="material-symbols-outlined" style='font-variation-settings: "FILL" 1;'>add</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Product 2: FIRE -->
+<div class="glass-panel rounded-xl overflow-hidden md:col-span-4 relative group product-card-hover transition-all duration-500 product-card" data-id="fire" data-image="https://lh3.googleusercontent.com/aida/AP1WRLtOEqABCY7A8caKetAOCKQb4saoy2dNf-Ony52XMSDghvBRfvtFU7wT_vuTak1CH4wlSUxS1F3xn5WxDLPBz5tlgiTlngp9zTgCykxtDsA7nsjbpoIALIvKn4Z2INL-hwhisJETC0DyLCajQwDt9Iv9Zr7BIIcZ-11NUL55j0TT2b_vR38H_vENrqFXXwrjBsFT2rVh17jXeia4-SGBTzy1blZ31klzB78eUmKOc2Y4ODXwRtyVnfRok2M" data-name="FIRE" data-price="90">
+<a href="/pxul_fire_functional_cart/code.html" class="absolute inset-0 z-10"></a>
+<div class="absolute inset-0 flex items-center justify-center p-8">
+<img alt="FIRE Device" class="h-full object-contain filter drop-shadow-2xl transition-transform duration-700 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDIXJCDtqjYmDHbPM1iCIAe1l60N517ddGy7QNRbt2CS4Eixg7Ov1YNW-5L4FJzQ_jLhnhcdwLrGe1ddJ_AwVzzmtEgSuwT6F3X-1X7NgpaB_x9K-sA1zgpHyeOVhsQVwqEruVV9Roz9OHAoWjZDSzNX1I5vLA2bT6N4rghxBx3cJsCRV_EDg1KHArxViuCJLXNBl3xkvkpNVJqYVIxveANuvfriZzo4bX56jalI7w05IOeTa5cfo_5yb78ux4cuprzWold7-MEEpejB_8"/>
+</div>
+<div class="absolute top-0 right-0 p-6">
+<span class="inline-block px-3 py-1 rounded-full border border-primary/50 text-primary font-label-sm text-label-sm uppercase backdrop-blur-md">Esencial</span>
+</div>
+<div class="absolute bottom-0 left-0 w-full p-6 bg-gradient-to-t from-black/90 to-transparent">
+<div class="flex justify-between items-end">
+<div>
+<h3 class="font-headline-lg text-headline-lg text-on-surface">FIRE</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">$90 MXN</p>
+</div>
+<button class="w-10 h-10 rounded-full bg-white/10 text-white flex items-center justify-center hover:bg-white hover:text-black transition-all add-to-cart-btn relative z-20">
+<span class="material-symbols-outlined">add</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Product 3: MOTI -->
+<div class="glass-panel rounded-xl overflow-hidden md:col-span-12 relative group product-card-hover transition-all duration-500 h-[300px] product-card" data-id="moti" data-image="https://lh3.googleusercontent.com/aida/AP1WRLuxOuF530mGc9-hG3GvPGLxDyLjLuTe_lu6rBoW0sm9MRpknaLG8I8kJzuFfjrcL4V0n1PlBL7e-Y46ii4VB9G_ixQrfNpzC0-_tH3JOFA9-zistChwoPbUtkki0FnGsAV2krgeuT77UkhJG8jBejw7rxUy7_b4JzRDj6lW3z8plUdUrsGnl0XsKu9TI7R8fYe8ush2brw0MPcc5cPNPnm1dnx9ZzcorKMXwfMVglGRCxMAFVUgQcI6ziYZ" data-name="MOTI" data-price="100">
+<a href="/pxul_moti_functional_cart/code.html" class="absolute inset-0 z-10"></a>
+<div class="absolute inset-0 flex items-center justify-end md:justify-center p-8 md:pr-40">
+<img alt="MOTI Device" class="h-full object-contain filter drop-shadow-2xl transition-transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD8aztFGSThYnyQs62oIWePjw4zo4_vPxo4mRqJ_dV9gtJkTu6Sn_dTb9A2_kXz7rrhoqfwvAu-9SvfyYoVpcG9bIwqtGOKAqlyVFUyyavlJzcaqI_CbnF21Dv5PAebSPwbFBET7mfofC9SZJPckKwh1_0dxOWyyDWQKKWUPVKkI3lW_DqPU8gTnU-IpV_ycIwVprXfLJm8IK0fSbC9L5Zycc1tw9SmEeWUkEErRpRU-id8jSlqs6CDwnCzLdJwF58yNnuDD0TuwFWLFXs"/>
+</div>
+<div class="absolute inset-0 p-8 md:p-12 flex flex-col justify-center w-full md:w-1/2 bg-gradient-to-r from-black/90 via-black/70 to-transparent">
+<span class="inline-block px-3 py-1 rounded-full border border-primary/50 text-primary font-label-sm text-label-sm uppercase mb-6 w-fit backdrop-blur-md">Innovación</span>
+<h3 class="font-display-lg-mobile text-display-lg-mobile text-on-surface mb-2">MOTI</h3>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-6 max-w-sm">Diseño compacto con tecnología de calentamiento avanzada.</p>
+<div class="flex items-center gap-6">
+<p class="font-headline-lg text-headline-lg text-primary">$100 MXN</p>
+<button class="ghost-btn px-6 py-2 rounded-lg font-label-sm text-label-sm uppercase font-bold transition-all add-to-cart-btn relative z-20">
+                                Agregar
+                            </button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Reviews Section -->
+<section class="py-24 bg-black border-y border-white/5 relative overflow-hidden">
+<div class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto relative z-10">
+<div class="text-center mb-16">
+<h2 class="font-headline-xl text-headline-xl text-on-surface mb-4">Experiencia Verificada</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">Lo que dicen nuestros clientes.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Review 1 -->
+<div class="glass-panel p-8 rounded-xl flex flex-col gap-6 border-transparent">
+<div class="flex text-primary">
+<span class="material-symbols-outlined" style='font-variation-settings: "FILL" 1;'>star</span>
+<span class="material-symbols-outlined" style='font-variation-settings: "FILL" 1;'>star</span>
+<span class="material-symbols-outlined" style='font-variation-settings: "FILL" 1;'>star</span>
+<span class="material-symbols-outlined" style='font-variation-settings: "FILL" 1;'>star</span>
+<span class="material-symbols-outlined" style='font-variation-settings: "FILL" 1;'>star</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface italic leading-relaxed">"La calidad del FASTA es incomparable. Entrega rápida en Celaya y el diseño del equipo es premium."</p>
+<div class="mt-auto">
+<p class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest">Alejandro M.</p>
+</div>
+</div>
+<!-- Review 2 -->
+<div class="glass-panel p-8 rounded-xl flex flex-col gap-6 border-transparent">
+<div class="flex text-primary">
+<span class="material-symbols-outlined" style='font-variation-settings: "FILL" 1;'>star</span>
+<span class="material-symbols-outlined" style='font-variation-settings: "FILL" 1;'>star</span>
+<span class="material-symbols-outlined" style='font-variation-settings: "FILL" 1;'>star</span>
+<span class="material-symbols-outlined" style='font-variation-settings: "FILL" 1;'>star</span>
+<span class="material-symbols-outlined" style='font-variation-settings: "FILL" 1;'>star</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface italic leading-relaxed">"El mejor servicio por Uber. El MOTI tiene un sabor increíble y dura muchísimo. Totalmente recomendado."</p>
+<div class="mt-auto">
+<p class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest">Sofía T.</p>
+</div>
+</div>
+<!-- Review 3 -->
+<div class="glass-panel p-8 rounded-xl flex flex-col gap-6 border-transparent">
+<div class="flex text-primary">
+<span class="material-symbols-outlined" style='font-variation-settings: "FILL" 1;'>star</span>
+<span class="material-symbols-outlined" style='font-variation-settings: "FILL" 1;'>star</span>
+<span class="material-symbols-outlined" style='font-variation-settings: "FILL" 1;'>star</span>
+<span class="material-symbols-outlined" style='font-variation-settings: "FILL" 1;'>star</span>
+<span class="material-symbols-outlined">star_half</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface italic leading-relaxed">"Diseño muy elegante y discreto. El modelo FIRE es perfecto para llevar a cualquier lado. Excelente atención."</p>
+<div class="mt-auto">
+<p class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest">Carlos R.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full relative bottom-0 bg-black border-t border-white/5">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-mobile md:px-margin-desktop py-16 max-w-container-max mx-auto">
+<div class="flex flex-col gap-6 col-span-1 md:col-span-2">
+<div class="w-32 h-auto opacity-80">
+</div>
+<div class="inline-flex items-center gap-3 px-4 py-2 border border-error/30 rounded-lg bg-error/5 w-fit mt-4">
+<span class="material-symbols-outlined text-error" style='font-variation-settings: "FILL" 1;'>warning</span>
+<span class="font-label-sm text-label-sm text-on-surface font-bold">18+ ONLY. El consumo de nicotina es adictivo.</span>
+</div>
+</div>
+<div class="flex flex-col gap-4 mt-8 md:mt-0">
+</div>
+<div class="flex flex-col gap-4 mt-8 md:mt-0">
+<h4 class="font-label-sm text-label-sm text-primary uppercase tracking-widest mb-2">Contacto</h4>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors w-fit" href="#">WhatsApp</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors w-fit" href="#">Soporte</a>
+</div>
+</div>
+<div class="border-t border-white/5 px-margin-mobile md:px-margin-desktop py-6 text-center md:text-left">
+<p class="font-label-sm text-label-sm text-on-surface-variant">© 2026 PXUL. Todos los derechos reservados.</p>
+</div>
+</footer>
+<script>
+        // Global Cart State
+        let cart = [];
+
+        // Expose updateQuantity globally
+        window.updateQuantity = function(id, delta) {
+            const item = cart.find(i => i.id === id);
+            if (item) {
+                item.quantity += delta;
+                if (item.quantity <= 0) {
+                    cart = cart.filter(i => i.id !== id);
+                }
+                updateCartUI();
+            }
+        };
+
+        document.addEventListener('DOMContentLoaded', () => {
+            const cartToggle = document.getElementById('cart-toggle');
+            const cartClose = document.getElementById('cart-close');
+            const cartSidebar = document.getElementById('cart-sidebar');
+            const cartOverlay = document.getElementById('cart-overlay');
+            const cartItemsContainer = document.getElementById('cart-items-container');
+            const cartTotal = document.getElementById('cart-total');
+            const cartCounter = document.getElementById('cart-counter');
+            const checkoutBtn = document.getElementById('checkout-btn');
+
+            function openCart() {
+                cartSidebar.classList.remove('translate-x-full');
+                cartOverlay.classList.remove('hidden');
+                setTimeout(() => {
+                    cartOverlay.classList.remove('opacity-0');
+                    cartOverlay.classList.add('opacity-100');
+                }, 10);
+                document.body.style.overflow = 'hidden'; 
+            }
+
+            function closeCart() {
+                cartSidebar.classList.add('translate-x-full');
+                cartOverlay.classList.remove('opacity-100');
+                cartOverlay.classList.add('opacity-0');
+                setTimeout(() => {
+                    cartOverlay.classList.add('hidden');
+                }, 300); 
+                document.body.style.overflow = '';
+            }
+
+            cartToggle.addEventListener('click', openCart);
+            cartClose.addEventListener('click', closeCart);
+            cartOverlay.addEventListener('click', closeCart);
+
+            window.updateCartUI = function() {
+                cartItemsContainer.innerHTML = '';
+                let total = 0;
+                let count = 0;
+
+                if (cart.length === 0) {
+                    cartItemsContainer.innerHTML = '<div class="mt-auto text-center py-8 text-on-surface-variant font-body-md text-body-md">Tu carrito está vacío.</div>';
+                } else {
+                    cart.forEach(item => {
+                        total += item.price * item.quantity;
+                        count += item.quantity;
+                        
+                        const itemHTML = `
+                            <div class="flex items-center gap-4 p-4 glass-panel rounded-lg border border-white/10 shrink-0">
+                                <img src="${item.image}" alt="${item.name}" class="w-12 h-12 object-contain">
+                                <div class="flex-grow">
+                                    <h4 class="font-bold text-on-surface text-sm uppercase">${item.name}</h4>
+                                    <p class="text-on-surface-variant text-xs mt-1">$${item.price} MXN</p>
+                                </div>
+                                <div class="flex items-center gap-3">
+                                    <button onclick="updateQuantity('${item.id}', -1)" class="w-6 h-6 rounded-full bg-white/10 flex items-center justify-center text-white hover:bg-white/20 transition-colors">
+                                        <span class="material-symbols-outlined text-[16px]">remove</span>
+                                    </button>
+                                    <span class="text-white font-bold w-4 text-center text-sm">${item.quantity}</span>
+                                    <button onclick="updateQuantity('${item.id}', 1)" class="w-6 h-6 rounded-full bg-white/10 flex items-center justify-center text-white hover:bg-white/20 transition-colors">
+                                        <span class="material-symbols-outlined text-[16px]">add</span>
+                                    </button>
+                                </div>
+                            </div>
+                        `;
+                        cartItemsContainer.insertAdjacentHTML('beforeend', itemHTML);
+                    });
+                }
+
+                cartTotal.textContent = `$${total.toFixed(2)} MXN`;
+                
+                if (count > 0) {
+                    cartCounter.textContent = count;
+                    cartCounter.classList.remove('hidden');
+                } else {
+                    cartCounter.classList.add('hidden');
+                }
+            };
+
+            function addToCart(id, name, price, image) {
+                const existing = cart.find(item => item.id === id);
+                if (existing) {
+                    existing.quantity += 1;
+                } else {
+                    cart.push({ id, name, price: parseFloat(price), image, quantity: 1, flavor: 'Original' });
+                }
+                window.updateCartUI();
+                openCart();
+            }
+
+            document.querySelectorAll('.add-to-cart-btn').forEach(btn => {
+                btn.addEventListener('click', (e) => {
+                    e.preventDefault();
+                    const card = btn.closest('.product-card');
+                    const id = card.dataset.id;
+                    const name = card.dataset.name;
+                    const price = card.dataset.price;
+                    const image = card.dataset.image;
+                    addToCart(id, name, price, image);
+                });
+            });
+
+            checkoutBtn.addEventListener('click', () => {
+                if (cart.length === 0) return;
+                
+                let message = 'Hola PXUL, quiero realizar el siguiente pedido:%0A%0A';
+                let total = 0;
+                
+                cart.forEach(item => {
+                    message += `- ${item.quantity}x ${item.name} ($${item.price * item.quantity})%0A`;
+                    total += item.price * item.quantity;
+                });
+                
+                message += `%0ATotal: $${total} MXN`;
+                
+                window.open(`https://wa.me/525653134068?text=${message}`, '_blank');
+            });
+        });
+    </script>
+</body></html>

@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="es" style=""><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>FASTA - Detalle de Producto | PXUL</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&amp;family=Inter:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "secondary-container": "#484949",
+                      "on-secondary": "#2f3131",
+                      "primary-fixed-dim": "#c6c6c6",
+                      "primary-fixed": "#e2e2e2",
+                      "on-tertiary-container": "#747576",
+                      "background": "#131313",
+                      "tertiary": "#c6c6c7",
+                      "inverse-on-surface": "#313030",
+                      "primary": "#c6c6c6",
+                      "surface-container": "#20201f",
+                      "on-primary-container": "#757575",
+                      "tertiary-container": "#000000",
+                      "surface-container-high": "#2a2a2a",
+                      "surface-tint": "#c6c6c6",
+                      "error-container": "#93000a",
+                      "on-error": "#690005",
+                      "inverse-surface": "#e5e2e1",
+                      "tertiary-fixed": "#e2e2e2",
+                      "secondary-fixed-dim": "#c6c6c6",
+                      "surface-container-lowest": "#0e0e0e",
+                      "surface": "#131313",
+                      "on-tertiary-fixed-variant": "#454747",
+                      "inverse-primary": "#5e5e5e",
+                      "surface-container-low": "#1c1b1b",
+                      "on-surface": "#e5e2e1",
+                      "primary-container": "#000000",
+                      "outline": "#988e90",
+                      "on-error-container": "#ffdad6",
+                      "error": "#ffb4ab",
+                      "surface-bright": "#393939",
+                      "on-primary-fixed-variant": "#474747",
+                      "outline-variant": "#4c4546",
+                      "on-tertiary": "#2f3131",
+                      "on-primary-fixed": "#1b1b1b",
+                      "on-secondary-fixed": "#1a1c1c",
+                      "on-background": "#e5e2e1",
+                      "secondary": "#c6c6c6",
+                      "on-primary": "#303030",
+                      "secondary-fixed": "#e3e2e2",
+                      "surface-variant": "#353535",
+                      "surface-dim": "#131313",
+                      "on-secondary-container": "#b8b8b8",
+                      "on-secondary-fixed-variant": "#464747",
+                      "on-tertiary-fixed": "#1a1c1c",
+                      "surface-container-highest": "#353535",
+                      "on-surface-variant": "#cfc4c5",
+                      "tertiary-fixed-dim": "#c6c6c7"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {
+                      "margin-desktop": "80px",
+                      "gutter": "24px",
+                      "margin-mobile": "20px",
+                      "unit": "8px",
+                      "container-max": "1440px"
+              },
+              "fontFamily": {
+                      "display-lg": ["Montserrat"],
+                      "display-lg-mobile": ["Montserrat"],
+                      "headline-lg": ["Montserrat"],
+                      "headline-xl": ["Montserrat"],
+                      "body-md": ["Inter"],
+                      "label-sm": ["Inter"],
+                      "body-lg": ["Inter"]
+              },
+              "fontSize": {
+                      "display-lg": ["80px", {"lineHeight": "90px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                      "display-lg-mobile": ["48px", {"lineHeight": "52px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                      "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                      "headline-xl": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                      "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                      "label-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                      "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}]
+              }
+            }
+          }
+        }
+    </script>
+<style>
+        body {
+            background-color: #000000; /* Deep absolute black base */
+            color: theme('colors.on-background');
+            -webkit-font-smoothing: antialiased;
+        }
+        
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        .chrome-btn {
+            background: linear-gradient(180deg, #FFFFFF 0%, #D1D1D1 50%, #A0A0A0 100%);
+            box-shadow: 0px 10px 30px rgba(255, 255, 255, 0.1), inset 0px 1px 0px rgba(255, 255, 255, 1);
+            color: #000000;
+            transition: all 0.3s ease;
+        }
+        
+        .chrome-btn:hover:not(:disabled) {
+            box-shadow: 0px 15px 40px rgba(255, 255, 255, 0.2), inset 0px 1px 0px rgba(255, 255, 255, 1);
+            transform: translateY(-2px);
+        }
+
+        .ghost-btn {
+            background: transparent;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            color: #FFFFFF;
+            transition: all 0.3s ease;
+        }
+
+        .ghost-btn:hover {
+            background: rgba(255, 255, 255, 0.1);
+            border-color: rgba(255, 255, 255, 0.4);
+        }
+
+        .flavor-selector input:checked + div {
+            border-color: theme('colors.primary');
+            background: rgba(255,255,255,0.05);
+            box-shadow: 0 0 15px rgba(255,255,255,0.1);
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col font-body-md text-body-md overflow-x-hidden selection:bg-primary selection:text-black" style="background-color: rgb(0, 0, 0);">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-surface/30 backdrop-blur-xl border-b border-white/10 transition-all duration-300">
+<div class="flex justify-between items-center h-20 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<a class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg font-bold tracking-tighter text-on-surface" href="/pxul_home_functional_cart/code.html">
+                PXUL
+            </a>
+<div class="hidden md:flex space-x-8 items-center">
+<a class="text-on-surface-variant hover:text-on-surface transition-colors duration-300 font-label-sm text-label-sm uppercase tracking-widest" href="/pxul_home_functional_cart/code.html">Inicio</a>
+<a class="text-primary font-bold border-b-2 border-primary pb-1 font-label-sm text-label-sm uppercase tracking-widest" href="/pxul_home_functional_cart/code.html#productos">Productos</a>
+<a class="text-on-surface-variant hover:text-on-surface transition-colors duration-300 font-label-sm text-label-sm uppercase tracking-widest" href="/pxul_home_functional_cart/code.html#nosotros">Nosotros</a>
+<a class="text-on-surface-variant hover:text-on-surface transition-colors duration-300 font-label-sm text-label-sm uppercase tracking-widest" href="/pxul_home_functional_cart/code.html#contacto">Contacto</a>
+</div>
+<div class="flex items-center space-x-6">
+<button class="text-on-surface-variant hover:text-on-surface transition-colors duration-300 hover:scale-95 ease-out relative" id="cartToggle">
+<span class="material-symbols-outlined" style='font-variation-settings: "FILL" 0;'>shopping_cart</span>
+<span class="absolute -top-2 -right-2 bg-primary text-black text-[10px] font-bold w-4 h-4 rounded-full flex items-center justify-center scale-0" id="cart-count">0</span>
+</button>
+</div>
+</div>
+</nav>
+<!-- Main Content Canvas -->
+<main class="flex-grow pt-32 pb-24 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto w-full relative z-10">
+<!-- Product Presentation Bento Grid -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter"><div class="lg:col-span-7 flex items-center justify-center relative group"><div class="absolute inset-0 bg-gradient-to-br from-white/5 to-transparent rounded-full blur-3xl opacity-30 group-hover:opacity-50 transition-opacity duration-500"></div><img alt="FASTA Vape" class="relative z-10 w-full max-w-[500px] h-auto object-contain transform hover:scale-105 transition-transform duration-500 grayscale" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAstWJRqUH9GXWLwy4XrvdLIottCHn-qxdL5bLhX-GQ14JNPenYaFb4pHIuV9a1LaJprO-ac7FbaLa8OVdVBr4m3H7szGYxfKsRtyBpDr7h6P9h7BlBKbpiP5Djk70FB-wDR23lHkbqwc53Hid1JvU9Hzr14RlPBgu_tpkTGglOVpnwGYAvzvgKnPVJROFZLEc9p5HbAanAoFKy09V9pXtot1wPUYjTepOowhQO6_xsTPeclBt4lOEZ0Ze7oDg-Jar14CjxJEgFHG-6jVg"/></div>
+<!-- Product Imagery (Left / Top) -->
+<!-- Product Details & Configuration (Right) -->
+<div class="lg:col-span-5 flex flex-col space-y-10 pl-0 lg:pl-8 pt-8 lg:pt-0">
+<!-- Header -->
+<div class="space-y-4">
+<h1 class="font-headline-xl text-headline-xl text-on-surface tracking-tight">FASTA</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant">Vape premium con sabores intensos y excelente rendimiento.</p>
+<div class="font-headline-lg text-headline-lg mt-2 text-white">$250 MXN</div>
+</div>
+<div class="h-px w-full bg-white/10"></div>
+<!-- Flavor Selection -->
+<div class="space-y-4">
+<div class="flex justify-between items-end">
+<h3 class="font-label-sm text-label-sm text-on-surface uppercase tracking-widest">Select Flavor</h3>
+<span class="font-label-sm text-label-sm text-on-surface-variant" id="flavor-display">Lime Sparkle Soda</span>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<label class="flavor-selector cursor-pointer relative">
+<input checked="" class="sr-only" name="flavor" onchange="document.getElementById('flavor-display').innerText = this.value" type="radio" value="Lime Sparkle Soda"/>
+<div class="glass-panel p-4 rounded-lg flex items-center space-x-3 transition-all duration-200">
+<div class="w-6 h-6 rounded-full bg-gradient-to-br from-white to-surface-variant shadow-inner"></div>
+<span class="font-body-md text-body-md text-on-surface">Lime Sparkle Soda</span>
+</div>
+</label>
+<label class="flavor-selector cursor-pointer relative">
+<input class="sr-only" name="flavor" onchange="document.getElementById('flavor-display').innerText = this.value" type="radio" value="Matcha Frappuccino"/>
+<div class="glass-panel p-4 rounded-lg flex items-center space-x-3 transition-all duration-200">
+<div class="w-6 h-6 rounded-full bg-gradient-to-br from-surface-variant to-black shadow-inner"></div>
+<span class="font-body-md text-body-md text-on-surface">Matcha Frappuccino</span>
+</div>
+</label>
+</div>
+</div>
+<!-- Quantity & Actions -->
+<div class="space-y-6 pt-4">
+<h3 class="font-label-sm text-label-sm text-on-surface uppercase tracking-widest">Quantity</h3>
+<div class="flex items-center space-x-6">
+<!-- Quantity Selector -->
+<div class="glass-panel flex items-center rounded-lg h-14 px-2">
+<button class="w-10 h-10 flex items-center justify-center text-on-surface-variant hover:text-white transition-colors" onclick="updateQty(-1)">
+<span class="material-symbols-outlined">remove</span>
+</button>
+<input class="w-12 bg-transparent text-center font-headline-lg text-headline-lg border-none focus:ring-0 text-white p-0" id="qty-input" max="10" min="1" readonly="" type="number" value="1"/>
+<button class="w-10 h-10 flex items-center justify-center text-on-surface-variant hover:text-white transition-colors" onclick="updateQty(1)">
+<span class="material-symbols-outlined">add</span>
+</button>
+</div>
+<!-- Add to Cart Button -->
+<button class="flex-grow h-14 chrome-btn rounded-lg font-headline-lg text-[18px] font-bold tracking-wide flex items-center justify-center space-x-2" id="add-to-cart">
+<span class="material-symbols-outlined" style='font-variation-settings: "FILL" 1;'>shopping_bag</span>
+<span class="">Agregar al carrito</span>
+</button>
+</div>
+</div>
+<!-- Technical Specs (Accordion Style Concept) -->
+<div class="mt-8 border-t border-white/10 pt-6 space-y-4">
+<button class="w-full flex justify-between items-center text-left group">
+<span class="font-label-sm text-label-sm text-on-surface uppercase tracking-widest group-hover:text-primary transition-colors">Technical Specifications</span>
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary transition-colors">add</span>
+</button>
+<!-- Content would go here, hidden by default -->
+</div>
+</div>
+</div>
+</main>
+<!-- SideNavBar (Cart Overlay - Hidden by default) -->
+<div class="fixed inset-0 bg-black/60 backdrop-blur-sm z-[55] hidden opacity-0 transition-opacity duration-300" id="sideNavOverlay"></div>
+<aside class="fixed right-0 top-0 h-full w-full md:w-[400px] z-[60] bg-surface-container-highest/95 backdrop-blur-2xl border-l border-white/10 shadow-2xl shadow-black/50 transform translate-x-full transition-transform duration-500 ease-in-out flex flex-col" id="sideNav">
+<div class="p-8 flex-grow flex flex-col max-h-screen">
+<!-- Header -->
+<div class="flex justify-between items-center mb-8 shrink-0">
+<div>
+<h2 class="font-headline-xl text-headline-xl text-primary tracking-tight">Tu Carrito</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">Exclusividad en cada calada</p>
+</div>
+<button class="text-on-surface-variant hover:text-white transition-colors" id="closeCart">
+<span class="material-symbols-outlined text-3xl">close</span>
+</button>
+</div>
+<!-- Cart Items Area -->
+<div class="flex-grow flex flex-col items-center justify-center text-center space-y-4 opacity-50" id="cart-empty-state">
+<span class="material-symbols-outlined text-6xl text-on-surface-variant" style='font-variation-settings: "FILL" 0;'>shopping_bag</span>
+<p class="font-body-lg text-body-lg text-on-surface-variant">Tu carrito está vacío.</p>
+</div>
+<div class="flex-grow overflow-y-auto hidden flex-col space-y-4 pr-2" id="cart-items-container">
+<!-- Items will be injected here -->
+</div>
+<!-- Footer / CTA -->
+<div class="mt-auto pt-8 border-t border-white/10 space-y-4 shrink-0">
+<div class="flex justify-between items-center mb-6">
+<span class="font-body-lg text-body-lg text-on-surface">Subtotal</span>
+<span class="font-headline-lg text-headline-lg text-white" id="cart-subtotal">$0 MXN</span>
+</div>
+<button class="w-full h-14 chrome-btn rounded-lg font-headline-lg text-[18px] font-bold tracking-wide flex items-center justify-center space-x-2 opacity-50 cursor-not-allowed" disabled="" id="checkout-btn">
+<span class="">Finalizar Compra</span>
+</button>
+</div>
+</div>
+</aside>
+<!-- Footer -->
+<footer class="w-full relative bottom-0 bg-surface-container-lowest border-t border-white/5 mt-auto">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-mobile md:px-margin-desktop py-16 max-w-container-max mx-auto">
+<div class="md:col-span-1 flex flex-col items-start">
+<span class="font-display-lg-mobile text-display-lg-mobile text-on-surface mb-4 font-bold tracking-tighter">PXUL</span>
+<p class="font-body-md text-body-md text-on-surface-variant mt-4">
+                    © 2026 PXUL. 18+ ONLY.<br/>El consumo de nicotina es adictivo.
+                </p>
+</div>
+<div class="flex flex-col space-y-3 mt-8 md:mt-0">
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-widest mb-2">Contacto</span>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">WhatsApp</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Soporte</a>
+</div>
+</div>
+</footer>
+<script>
+        // Quantity Logic
+        function updateQty(change) {
+            const input = document.getElementById('qty-input');
+            let current = parseInt(input.value);
+            let newVal = current + change;
+            if(newVal >= 1 && newVal <= 10) {
+                input.value = newVal;
+            }
+        }
+
+        // Cart Drawer Logic
+        const cartToggle = document.getElementById('cartToggle');
+        const closeCart = document.getElementById('closeCart');
+        const sideNav = document.getElementById('sideNav');
+        const sideNavOverlay = document.getElementById('sideNavOverlay');
+
+        function toggleCart() {
+            const isClosed = sideNav.classList.contains('translate-x-full');
+            if (isClosed) {
+                sideNav.classList.remove('translate-x-full');
+                sideNavOverlay.classList.remove('hidden');
+                setTimeout(() => sideNavOverlay.classList.remove('opacity-0'), 10);
+                document.body.style.overflow = 'hidden';
+            } else {
+                sideNav.classList.add('translate-x-full');
+                sideNavOverlay.classList.add('opacity-0');
+                setTimeout(() => sideNavOverlay.classList.add('hidden'), 300);
+                document.body.style.overflow = '';
+            }
+        }
+
+        cartToggle.addEventListener('click', toggleCart);
+        closeCart.addEventListener('click', toggleCart);
+        sideNavOverlay.addEventListener('click', toggleCart);
+
+        // Shopping Cart Logic
+        let cart = [];
+        const productPrice = 250;
+
+        document.getElementById('add-to-cart').addEventListener('click', () => {
+            const flavor = document.querySelector('input[name="flavor"]:checked').value;
+            const qty = parseInt(document.getElementById('qty-input').value);
+            
+            const existingItemIndex = cart.findIndex(item => item.flavor === flavor);
+            if(existingItemIndex !== -1) {
+                cart[existingItemIndex].qty += qty;
+            } else {
+                cart.push({ name: 'FASTA', flavor: flavor, qty: qty, price: productPrice });
+            }
+            
+            updateCartUI();
+            
+            // Visual feedback
+            const btn = document.getElementById('add-to-cart');
+            const originalText = btn.innerHTML;
+            btn.innerHTML = `<span class="material-symbols-outlined">check</span><span>Agregado</span>`;
+            setTimeout(() => {
+                btn.innerHTML = originalText;
+            }, 1500);
+        });
+
+        function updateCartUI() {
+            const emptyState = document.getElementById('cart-empty-state');
+            const itemsContainer = document.getElementById('cart-items-container');
+            const subtotalEl = document.getElementById('cart-subtotal');
+            const checkoutBtn = document.getElementById('checkout-btn');
+            const cartCount = document.getElementById('cart-count');
+
+            let totalQty = 0;
+            let totalAmount = 0;
+            
+            if (cart.length === 0) {
+                emptyState.classList.remove('hidden');
+                emptyState.classList.add('flex');
+                itemsContainer.classList.add('hidden');
+                itemsContainer.classList.remove('flex');
+                checkoutBtn.classList.add('opacity-50', 'cursor-not-allowed');
+                checkoutBtn.disabled = true;
+            } else {
+                emptyState.classList.add('hidden');
+                emptyState.classList.remove('flex');
+                itemsContainer.classList.remove('hidden');
+                itemsContainer.classList.add('flex');
+                checkoutBtn.classList.remove('opacity-50', 'cursor-not-allowed');
+                checkoutBtn.disabled = false;
+
+                itemsContainer.innerHTML = '';
+                cart.forEach((item, index) => {
+                    totalQty += item.qty;
+                    totalAmount += item.qty * item.price;
+                    itemsContainer.innerHTML += `
+                        <div class="flex justify-between items-center bg-white/5 p-4 rounded-lg border border-white/5">
+                            <div>
+                                <div class="font-headline-lg text-[16px] text-white">${item.name}</div>
+                                <div class="font-label-sm text-on-surface-variant mt-1">${item.flavor}</div>
+                                <div class="font-body-md text-primary mt-2">$${item.price} MXN <span class="text-on-surface-variant text-sm">x${item.qty}</span></div>
+                            </div>
+                            <button onclick="removeFromCart(${index})" class="w-8 h-8 flex items-center justify-center rounded-full bg-white/5 text-on-surface-variant hover:text-error hover:bg-error/10 transition-colors">
+                                <span class="material-symbols-outlined text-lg">delete</span>
+                            </button>
+                        </div>
+                    `;
+                });
+            }
+
+            subtotalEl.innerText = `$${totalAmount} MXN`;
+            cartCount.innerText = totalQty;
+            
+            if(totalQty > 0) {
+                cartCount.classList.remove('scale-0');
+            } else {
+                cartCount.classList.add('scale-0');
+            }
+        }
+
+        window.removeFromCart = function(index) {
+            cart.splice(index, 1);
+            updateCartUI();
+        }
+
+        document.getElementById('checkout-btn').addEventListener('click', () => {
+            if (cart.length === 0) return;
+            
+            let itemsText = cart.map(item => `${item.qty}x ${item.name} (${item.flavor})`).join(', ');
+            let totalAmount = cart.reduce((sum, item) => sum + (item.qty * item.price), 0);
+            
+            let message = `Hola PXUL, quiero realizar el siguiente pedido:\n${itemsText}\nTotal: $${totalAmount}`;
+            let whatsappUrl = `https://wa.me/525653134068?text=${encodeURIComponent(message)}`;
+            
+            window.open(whatsappUrl, '_blank');
+        });
+        
+        // Initialize UI
+        updateCartUI();
+    </script>
+</body></html>

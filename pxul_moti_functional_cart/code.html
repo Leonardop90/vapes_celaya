@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="es" style="width: 1280px; height: 1361px; overflow: hidden; position: relative;"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>PXUL - MOTI</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=Montserrat:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Config -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "secondary-container": "#484949",
+                        "on-secondary": "#2f3131",
+                        "primary-fixed-dim": "#c6c6c6",
+                        "primary-fixed": "#e2e2e2",
+                        "on-tertiary-container": "#747576",
+                        "background": "#131313",
+                        "tertiary": "#c6c6c7",
+                        "inverse-on-surface": "#313030",
+                        "primary": "#c6c6c6",
+                        "surface-container": "#20201f",
+                        "on-primary-container": "#757575",
+                        "tertiary-container": "#000000",
+                        "surface-container-high": "#2a2a2a",
+                        "surface-tint": "#c6c6c6",
+                        "error-container": "#93000a",
+                        "on-error": "#690005",
+                        "inverse-surface": "#e5e2e1",
+                        "tertiary-fixed": "#e2e2e2",
+                        "secondary-fixed-dim": "#c6c6c6",
+                        "surface-container-lowest": "#0e0e0e",
+                        "surface": "#131313",
+                        "on-tertiary-fixed-variant": "#454747",
+                        "inverse-primary": "#5e5e5e",
+                        "surface-container-low": "#1c1b1b",
+                        "on-surface": "#e5e2e1",
+                        "primary-container": "#000000",
+                        "outline": "#988e90",
+                        "on-error-container": "#ffdad6",
+                        "error": "#ffb4ab",
+                        "surface-bright": "#393939",
+                        "on-primary-fixed-variant": "#474747",
+                        "outline-variant": "#4c4546",
+                        "on-tertiary": "#2f3131",
+                        "on-primary-fixed": "#1b1b1b",
+                        "on-secondary-fixed": "#1a1c1c",
+                        "on-background": "#e5e2e1",
+                        "secondary": "#c6c6c6",
+                        "on-primary": "#303030",
+                        "secondary-fixed": "#e3e2e2",
+                        "surface-variant": "#353535",
+                        "surface-dim": "#131313",
+                        "on-secondary-container": "#b8b8b8",
+                        "on-secondary-fixed-variant": "#464747",
+                        "on-tertiary-fixed": "#1a1c1c",
+                        "surface-container-highest": "#353535",
+                        "on-surface-variant": "#cfc4c5",
+                        "tertiary-fixed-dim": "#c6c6c7"
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    spacing: {
+                        "margin-desktop": "80px",
+                        "gutter": "24px",
+                        "margin-mobile": "20px",
+                        "unit": "8px",
+                        "container-max": "1440px"
+                    },
+                    fontFamily: {
+                        "display-lg": ["Montserrat", "sans-serif"],
+                        "display-lg-mobile": ["Montserrat", "sans-serif"],
+                        "headline-lg": ["Montserrat", "sans-serif"],
+                        "headline-xl": ["Montserrat", "sans-serif"],
+                        "body-md": ["Inter", "sans-serif"],
+                        "label-sm": ["Inter", "sans-serif"],
+                        "body-lg": ["Inter", "sans-serif"]
+                    },
+                    fontSize: {
+                        "display-lg": ["80px", { "lineHeight": "90px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "display-lg-mobile": ["48px", { "lineHeight": "52px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "fontWeight": "600" }],
+                        "headline-xl": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "label-sm": ["12px", { "lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        
+        body {
+            background-color: #000000;
+            color: theme('colors.on-surface');
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* High-end Chrome Button Style */
+        .btn-chrome {
+            background: linear-gradient(135deg, #ffffff 0%, #c6c6c6 40%, #8e8e8e 100%);
+            color: #000000;
+            box-shadow: 0 4px 15px rgba(255, 255, 255, 0.1), inset 0 1px 0 rgba(255, 255, 255, 0.5);
+            transition: all 0.3s ease;
+        }
+        .btn-chrome:hover {
+            box-shadow: 0 8px 25px rgba(255, 255, 255, 0.2), inset 0 1px 0 rgba(255, 255, 255, 0.8);
+            transform: translateY(-1px);
+            filter: brightness(1.1);
+        }
+        .btn-chrome:active {
+            transform: translateY(1px);
+            box-shadow: 0 2px 10px rgba(255, 255, 255, 0.1);
+        }
+
+        /* Glassmorphism utilities */
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+        
+        .flavor-chip.active {
+            background: rgba(255, 255, 255, 0.15);
+            border-color: rgba(255, 255, 255, 0.5);
+            color: #ffffff;
+        }
+
+        /* Smooth scroll for interactions */
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        /* Cart Overlay */
+        #cart-overlay {
+            transition: opacity 0.3s ease;
+        }
+        #cart-drawer {
+            transition: transform 0.3s ease;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col bg-black">
+<!-- TopNavBar -->
+<nav class="bg-black/50 backdrop-blur-xl fixed top-0 w-full z-40 border-b border-white/10 flat no shadows text-primary font-headline-lg text-headline-lg font-body-md text-body-md font-label-sm text-label-sm flex justify-between items-center h-20 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto left-0 right-0">
+<!-- Brand Logo -->
+<a class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg font-bold tracking-tighter text-on-surface hover:text-primary transition-colors duration-300" href="/pxul_home_functional_cart/code.html">
+            PXUL
+        </a>
+<!-- Navigation Links (Hidden on small mobile, flex on md) -->
+<div class="hidden md:flex gap-8 items-center">
+<a class="text-on-surface-variant hover:text-on-surface transition-colors duration-300 font-label-sm text-label-sm uppercase hover:bg-white/10 px-3 py-2 rounded-md" href="/pxul_home_functional_cart/code.html">Inicio</a>
+<!-- Active State -->
+<a class="text-primary font-bold border-b-2 border-primary pb-1 font-label-sm text-label-sm uppercase scale-95 duration-200 ease-out" href="/pxul_home_functional_cart/code.html#productos">Productos</a>
+<a class="text-on-surface-variant hover:text-on-surface transition-colors duration-300 font-label-sm text-label-sm uppercase hover:bg-white/10 px-3 py-2 rounded-md" href="/pxul_home_functional_cart/code.html#nosotros">Nosotros</a>
+<a class="text-on-surface-variant hover:text-on-surface transition-colors duration-300 font-label-sm text-label-sm uppercase hover:bg-white/10 px-3 py-2 rounded-md" href="/pxul_home_functional_cart/code.html#contacto">Contacto</a>
+</div>
+<!-- Trailing Icon -->
+<button aria-label="Cart" class="text-on-surface-variant hover:text-primary transition-colors duration-300 p-2 hover:bg-white/10 rounded-full relative" onclick="toggleCart()">
+<span class="material-symbols-outlined text-2xl" data-icon="shopping_cart">shopping_cart</span>
+<span class="absolute top-0 right-0 bg-white text-black text-xs font-bold w-4 h-4 rounded-full flex items-center justify-center hidden" id="cart-counter">0</span>
+</button>
+</nav>
+<!-- Cart Overlay & Drawer -->
+<div class="fixed inset-0 bg-black/60 backdrop-blur-sm z-50 hidden opacity-0" id="cart-overlay" onclick="toggleCart()"></div>
+<div class="fixed top-0 right-0 h-full w-full max-w-md bg-surface-container-low border-l border-white/10 z-50 transform translate-x-full shadow-2xl flex flex-col" id="cart-drawer">
+<div class="flex items-center justify-between p-6 border-b border-white/10">
+<h2 class="font-headline-lg text-headline-lg text-on-surface font-bold uppercase tracking-wide">Carrito</h2>
+<button class="text-on-surface-variant hover:text-white transition-colors p-2" onclick="toggleCart()">
+<span class="material-symbols-outlined">close</span>
+</button>
+</div>
+<div class="flex-grow overflow-y-auto p-6 flex flex-col gap-4" id="cart-items">
+<!-- Empty State -->
+<div class="text-center text-on-surface-variant font-body-md py-10" id="empty-cart-msg">
+            Tu carrito está vacío
+        </div>
+</div>
+<div class="p-6 border-t border-white/10 bg-surface-container">
+<div class="flex justify-between items-center mb-6">
+<span class="font-body-lg text-on-surface-variant uppercase tracking-wider text-sm">Total</span>
+<span class="font-headline-lg text-headline-lg font-bold text-on-surface" id="cart-total">$0 MXN</span>
+</div>
+<button class="btn-chrome w-full py-4 rounded font-display-lg text-label-sm uppercase tracking-widest flex items-center justify-center gap-2 opacity-50 cursor-not-allowed" disabled="" id="checkout-btn" onclick="checkout()">
+<span class="material-symbols-outlined text-xl">send</span>
+            Finalizar Compra
+        </button>
+</div>
+</div>
+<!-- Main Content Area -->
+<main class="flex-grow pt-32 pb-24 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto w-full">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-24 items-start">
+<!-- Left: Product Image Showcase -->
+<div class="relative w-full aspect-square md:aspect-[4/5] glass-panel rounded-2xl overflow-hidden flex items-center justify-center p-8 group">
+<!-- Ambient Glow Behind Image -->
+<div class="absolute inset-0 bg-gradient-to-tr from-black/50 to-transparent pointer-events-none"></div>
+<img alt="MOTI" class="w-full h-full object-contain opacity-90 group-hover:scale-105 transition-transform duration-700 ease-in-out relative z-10" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCCK5K6IUYdmve71FYoBbAui_J1MSBEvP_Hapzi0i0xVNBjG0NGJh48hXuZ8emXIVk4DG_DYs4bVuyfUt4h-dJX98e-SfVOFmQOrlCwaHJNUOEt0ngs98pvAljsSp1ps6P2LmmlA9-Ru8FINgQBvr96XAlmmRvEFy2zTbvj8340p69ul_Ls55kqwC5ffunyfRL0MYOJ1ScoULh9O3gbl4NCP_d_PcPViXrII7SNp0RdHEeYiweEQtUiHqSmEeKLy1RHRM2PHMLC1ksKRdg"/>
+<!-- Floating Badge -->
+<div class="absolute top-6 left-6 z-20">
+<span class="px-3 py-1 rounded-full font-label-sm text-label-sm uppercase tracking-wider border border-white/20 bg-black/40 backdrop-blur-md text-on-surface">Premium</span>
+</div>
+</div>
+<!-- Right: Product Details -->
+<div class="flex flex-col gap-8 lg:py-12">
+<!-- Title & Price -->
+<div class="flex flex-col gap-2">
+<h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-on-surface font-bold tracking-tighter uppercase" id="product-name">MOTI</h1>
+<p class="font-headline-xl text-headline-xl font-semibold text-on-surface" data-price="100" id="product-price">$100 MXN</p>
+</div>
+<!-- Description -->
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-lg leading-relaxed">
+                    Gran variedad de sabores y excelente calidad. Un dispositivo diseñado para ofrecer una experiencia superior en cada calada, combinando tecnología de punta con una estética industrial refinada.
+                </p>
+<hr class="border-t border-white/5 w-full"/>
+<!-- Flavor Selector -->
+<div class="flex flex-col gap-4">
+<h3 class="font-label-sm text-label-sm text-on-surface uppercase tracking-[0.2em]">Seleccionar Sabor</h3>
+<div class="flex flex-wrap gap-3" id="flavor-container">
+<button class="flavor-chip active px-4 py-2 rounded-full font-label-sm text-label-sm uppercase tracking-wider border border-white/10 text-on-surface-variant transition-all duration-300">Cherry Lemonade</button>
+<button class="flavor-chip px-4 py-2 rounded-full font-label-sm text-label-sm uppercase tracking-wider border border-white/10 text-on-surface-variant hover:bg-white/5 transition-all duration-300">Pomelo Pearl Grape</button>
+<button class="flavor-chip px-4 py-2 rounded-full font-label-sm text-label-sm uppercase tracking-wider border border-white/10 text-on-surface-variant hover:bg-white/5 transition-all duration-300">Blueberry Peach Gummy</button>
+<button class="flavor-chip px-4 py-2 rounded-full font-label-sm text-label-sm uppercase tracking-wider border border-white/10 text-on-surface-variant hover:bg-white/5 transition-all duration-300">Pink Bomb</button>
+<button class="flavor-chip px-4 py-2 rounded-full font-label-sm text-label-sm uppercase tracking-wider border border-white/10 text-on-surface-variant hover:bg-white/5 transition-all duration-300">Sour Apple Peach</button>
+<button class="flavor-chip px-4 py-2 rounded-full font-label-sm text-label-sm uppercase tracking-wider border border-white/10 text-on-surface-variant hover:bg-white/5 transition-all duration-300">Grape</button>
+<button class="flavor-chip px-4 py-2 rounded-full font-label-sm text-label-sm uppercase tracking-wider border border-white/10 text-on-surface-variant hover:bg-white/5 transition-all duration-300">Cool Mint</button>
+</div>
+</div>
+<!-- Quantity & CTA -->
+<div class="flex flex-col sm:flex-row gap-6 mt-4 items-start sm:items-center">
+<!-- Quantity -->
+<div class="flex items-center glass-panel rounded-lg p-1">
+<button aria-label="Decrease quantity" class="w-10 h-10 flex items-center justify-center text-on-surface-variant hover:text-white transition-colors" onclick="updateQty(-1)">
+<span class="material-symbols-outlined text-lg">remove</span>
+</button>
+<input class="w-12 text-center bg-transparent border-none text-on-surface font-body-lg text-body-lg focus:ring-0" id="qty-input" readonly="" type="text" value="1"/>
+<button aria-label="Increase quantity" class="w-10 h-10 flex items-center justify-center text-on-surface-variant hover:text-white transition-colors" onclick="updateQty(1)">
+<span class="material-symbols-outlined text-lg">add</span>
+</button>
+</div>
+<!-- Add to Cart Button -->
+<button class="btn-chrome w-full sm:w-auto px-10 py-4 rounded font-display-lg text-label-sm uppercase tracking-widest flex-grow max-w-[300px] flex items-center justify-center gap-3" onclick="addToCart()">
+<span class="material-symbols-outlined text-xl" style='font-variation-settings: "FILL" 1;'>shopping_bag</span>
+                        Agregar al carrito
+                    </button>
+</div>
+<!-- Extra Info List -->
+<ul class="mt-8 space-y-3 font-body-md text-body-md text-on-surface-variant/70 border-t border-white/5 pt-8">
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-sm text-on-surface">verified</span>
+                        Producto 100% Original
+                    </li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-sm text-on-surface">local_shipping</span>
+                        Envío discreto y seguro
+                    </li>
+</ul>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-black text-primary font-body-md text-body-md font-label-sm text-label-sm w-full relative bottom-0 border-t border-white/5 flat grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-mobile md:px-margin-desktop py-16 max-w-container-max mx-auto mt-auto">
+<!-- Brand & Copyright Col -->
+<div class="flex flex-col gap-4 md:col-span-2">
+<h2 class="font-display-lg-mobile text-display-lg-mobile text-on-surface mb-4 font-bold tracking-tighter">PXUL</h2>
+<p class="text-on-surface-variant font-body-md text-body-md max-w-xs">
+                © 2026 PXUL. 18+ ONLY. El consumo de nicotina es adictivo.
+            </p>
+</div>
+<!-- Links Col -->
+<!-- Support Col -->
+<div class="flex flex-col gap-3">
+<h4 class="font-label-sm text-label-sm text-on-surface uppercase tracking-widest mb-2">Ayuda</h4>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md text-body-md" href="#">WhatsApp</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md text-body-md" href="#">Soporte</a>
+</div>
+</footer>
+<!-- Interactive Scripts -->
+<script>
+        // Global Cart State
+        let cart = [];
+        const WHATSAPP_NUMBER = "5653134068";
+
+        // Flavor selection logic
+        let selectedFlavor = "Cherry Lemonade";
+        const flavorChips = document.querySelectorAll('.flavor-chip');
+        flavorChips.forEach(chip => {
+            chip.addEventListener('click', () => {
+                // Remove active class from all
+                flavorChips.forEach(c => {
+                    c.classList.remove('active');
+                    c.classList.add('hover:bg-white/5');
+                });
+                // Add active class to clicked
+                chip.classList.add('active');
+                chip.classList.remove('hover:bg-white/5');
+                selectedFlavor = chip.textContent.trim();
+            });
+        });
+
+        // Quantity logic
+        function updateQty(change) {
+            const input = document.getElementById('qty-input');
+            let current = parseInt(input.value);
+            let newVal = current + change;
+            if (newVal >= 1) {
+                input.value = newVal;
+            }
+        }
+        
+        // Cart Logic
+        function addToCart() {
+            const qty = parseInt(document.getElementById('qty-input').value);
+            const name = document.getElementById('product-name').textContent.trim();
+            const price = parseInt(document.getElementById('product-price').getAttribute('data-price'));
+            
+            // Check if item already exists in cart with same flavor
+            const existingItemIndex = cart.findIndex(item => item.name === name && item.flavor === selectedFlavor);
+            
+            if (existingItemIndex > -1) {
+                cart[existingItemIndex].qty += qty;
+            } else {
+                cart.push({
+                    name: name,
+                    flavor: selectedFlavor,
+                    price: price,
+                    qty: qty
+                });
+            }
+            
+            updateCartUI();
+            toggleCart(); // Open cart to show item added
+            
+            // Reset quantity input
+            document.getElementById('qty-input').value = "1";
+        }
+        
+        function removeFromCart(index) {
+            cart.splice(index, 1);
+            updateCartUI();
+        }
+        
+        function updateCartUI() {
+            const cartItemsContainer = document.getElementById('cart-items');
+            const emptyMsg = document.getElementById('empty-cart-msg');
+            const cartTotal = document.getElementById('cart-total');
+            const checkoutBtn = document.getElementById('checkout-btn');
+            const cartCounter = document.getElementById('cart-counter');
+            
+            // Update Counter
+            const totalItems = cart.reduce((sum, item) => sum + item.qty, 0);
+            if (totalItems > 0) {
+                cartCounter.textContent = totalItems;
+                cartCounter.classList.remove('hidden');
+            } else {
+                cartCounter.classList.add('hidden');
+            }
+            
+            // Clear current items (except empty message)
+            cartItemsContainer.innerHTML = '';
+            
+            let total = 0;
+            
+            if (cart.length === 0) {
+                cartItemsContainer.appendChild(emptyMsg);
+                emptyMsg.style.display = 'block';
+                checkoutBtn.disabled = true;
+                checkoutBtn.classList.add('opacity-50', 'cursor-not-allowed');
+            } else {
+                // emptyMsg.style.display = 'none'; // Re-created each time, so just don't append it
+                checkoutBtn.disabled = false;
+                checkoutBtn.classList.remove('opacity-50', 'cursor-not-allowed');
+                
+                cart.forEach((item, index) => {
+                    total += item.price * item.qty;
+                    
+                    const itemEl = document.createElement('div');
+                    itemEl.className = 'glass-panel rounded-lg p-4 flex justify-between items-center';
+                    itemEl.innerHTML = `
+                        <div class="flex flex-col gap-1">
+                            <span class="font-bold text-on-surface">${item.name}</span>
+                            <span class="text-xs text-on-surface-variant uppercase tracking-wider">${item.flavor}</span>
+                            <span class="text-sm mt-1">$${item.price} MXN x ${item.qty}</span>
+                        </div>
+                        <button onclick="removeFromCart(${index})" class="text-on-surface-variant hover:text-error transition-colors p-2">
+                            <span class="material-symbols-outlined text-lg">delete</span>
+                        </button>
+                    `;
+                    cartItemsContainer.appendChild(itemEl);
+                });
+            }
+            
+            cartTotal.textContent = `$${total} MXN`;
+        }
+        
+        // Cart UI Toggle
+        const cartOverlay = document.getElementById('cart-overlay');
+        const cartDrawer = document.getElementById('cart-drawer');
+        let cartOpen = false;
+        
+        function toggleCart() {
+            cartOpen = !cartOpen;
+            if (cartOpen) {
+                cartOverlay.classList.remove('hidden');
+                // Small delay to allow display:block to apply before animating opacity
+                setTimeout(() => {
+                    cartOverlay.classList.remove('opacity-0');
+                    cartDrawer.classList.remove('translate-x-full');
+                }, 10);
+                document.body.style.overflow = 'hidden'; // Prevent background scrolling
+            } else {
+                cartOverlay.classList.add('opacity-0');
+                cartDrawer.classList.add('translate-x-full');
+                setTimeout(() => {
+                    cartOverlay.classList.add('hidden');
+                }, 300); // match transition duration
+                document.body.style.overflow = '';
+            }
+        }
+        
+        // WhatsApp Checkout
+        function checkout() {
+            if (cart.length === 0) return;
+            
+            let total = 0;
+            let itemsText = cart.map(item => {
+                total += item.price * item.qty;
+                return `- ${item.qty}x ${item.name} (${item.flavor})`;
+            }).join('%0A');
+            
+            const message = `Hola PXUL, quiero realizar el siguiente pedido:%0A%0A${itemsText}%0A%0ATotal: $${total}`;
+            const whatsappUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${message}`;
+            
+            window.open(whatsappUrl, '_blank');
+        }
+    </script>
+</body></html>
